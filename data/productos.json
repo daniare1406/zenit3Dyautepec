@@ -1,8 +1,8 @@
 [
   {
     "categoria": "ahorro",
-    "nombre": "Caja Reto $1,000 (sin ventana)",
-    "descripcion": "MDF 3mm corte láser con parte trasera grabada.",
+    "nombre": "Mini Caja de Ahorro (Clásica)",
+    "descripcion": "Tamaño: 14 cm alto × 17 cm ancho × 6 cm fondo. Metas disponibles: $500, $1,000, $2,000 y $5,000 (la foto es de referencia). Parte trasera grabada.",
     "precio": 50,
     "imagenes": [
       "img/caja-1000-frente.webp",
@@ -11,8 +11,8 @@
   },
   {
     "categoria": "ahorro",
-    "nombre": "Caja Reto $1,000 (con ventana)",
-    "descripcion": "MDF 3mm con ventana de acetato grabada a láser.",
+    "nombre": "Mini Caja de Ahorro (Con ventana)",
+    "descripcion": "Tamaño: 14 cm alto × 17 cm ancho × 6 cm fondo. Metas disponibles: $500, $1,000, $2,000 y $5,000 (la foto es de referencia). Ventana transparente grabada.",
     "precio": 70,
     "imagenes": [
       "img/caja-1000-frente.webp",
@@ -22,7 +22,7 @@
   {
     "categoria": "san-valentin",
     "nombre": "Caja Corazón Doble Puerta",
-    "descripcion": "Triplay 10x12 cm con puertas que abren hacia los lados.",
+    "descripcion": "Caja de madera de 10 × 12 cm con puertas que abren hacia los lados.",
     "precio": 120,
     "imagenes": [
       "img/caja-corazon-cerrada.webp",
@@ -33,8 +33,8 @@
   {
     "categoria": "llaveros",
     "nombre": "Llavero Código Spotify",
-    "descripcion": "Acrílico negro grabado a láser con tu canción favorita.",
-    "precio": 40,
+    "descripcion": "Acrílico negro grabado con tu canción favorita.",
+    "precio": 35,
     "imagen": "img/llavero-spotify.webp"
   }
 ]
