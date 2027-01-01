@@ -1,0 +1,30 @@
+[
+  {
+    "categoria": "ahorro",
+    "nombre": "Caja Reto $1,000 (sin ventana)",
+    "descripcion": "MDF 3mm corte láser. Ideal para iniciar el año ahorrando.",
+    "precio": 50,
+    "imagen": "img/caja-ahorro-1000.webp"
+  },
+  {
+    "categoria": "ahorro",
+    "nombre": "Caja Reto $1,000 (con ventana)",
+    "descripcion": "MDF 3mm con ventana de acetato grabada a láser.",
+    "precio": 70,
+    "imagen": "img/caja-ahorro-1000.webp"
+  },
+  {
+    "categoria": "san-valentin",
+    "nombre": "Caja Corazón Doble Puerta",
+    "descripcion": "Triplay 10x12 cm con puertas que abren hacia los lados.",
+    "precio": 120,
+    "imagen": "img/caja-corazon.webp"
+  },
+  {
+    "categoria": "llaveros",
+    "nombre": "Llavero Código Spotify",
+    "descripcion": "Acrílico negro grabado a láser con tu canción favorita.",
+    "precio": 40,
+    "imagen": "img/llavero-spotify.webp"
+  }
+]
