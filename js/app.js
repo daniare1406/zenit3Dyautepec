@@ -2,7 +2,7 @@ const TELEFONO_WA = "522202331806";
 
 async function cargarProductos(filtroCategoria) {
   const contenedor = document.getElementById("catalogo");
-  const resp = await fetch("data/productos.json");
+  const resp = await fetch(`data/productos.json?v=${Date.now()}`);
   const productos = await resp.json();
 
   const lista = filtroCategoria === "todos"
