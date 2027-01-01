@@ -2,7 +2,7 @@
   {
     "categoria": "ahorro",
     "nombre": "Mini Caja de Ahorro (Clásica)",
-    "descripcion": "Tamaño: 14 cm alto × 17 cm ancho × 6 cm fondo. Metas disponibles: $500, $1,000, $2,000 y $5,000 (la foto es de referencia). Parte trasera grabada.",
+    "descripcion": "Tamaño: 14 cm alto × 17 cm ancho × 6 cm fondo. Metas disponibles: $500, $1,000, $2,000 y $5,000",
     "precio": 50,
     "imagenes": [
       "img/caja-1000-frente.webp",
@@ -12,7 +12,7 @@
   {
     "categoria": "ahorro",
     "nombre": "Mini Caja de Ahorro (Con ventana)",
-    "descripcion": "Tamaño: 14 cm alto × 17 cm ancho × 6 cm fondo. Metas disponibles: $500, $1,000, $2,000 y $5,000 (la foto es de referencia). Ventana transparente grabada.",
+    "descripcion": "Tamaño: 14 cm alto × 17 cm ancho × 6 cm fondo. Metas disponibles: $500, $1,000, $2,000 y $5,000. Ventana transparente grabada.",
     "precio": 70,
     "imagenes": [
       "img/caja-1000-frente.webp",
