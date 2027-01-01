@@ -5,8 +5,8 @@
     "descripcion": "MDF 3mm corte láser con parte trasera grabada.",
     "precio": 50,
     "imagenes": [
-      "caja-1000-frente.webp",
-      "caja-1000-atras.webp"
+      "img/caja-1000-frente.webp",
+      "img/caja-1000-atras.webp"
     ]
   },
   {
@@ -15,8 +15,8 @@
     "descripcion": "MDF 3mm con ventana de acetato grabada a láser.",
     "precio": 70,
     "imagenes": [
-      "caja-1000-frente.webp",
-      "caja-1000-ventana.webp"
+      "img/caja-1000-frente.webp",
+      "img/caja-1000-ventana.webp"
     ]
   },
   {
@@ -25,9 +25,9 @@
     "descripcion": "Triplay 10x12 cm con puertas que abren hacia los lados.",
     "precio": 120,
     "imagenes": [
-      "caja-corazon-cerrada.webp",
-      "caja-corazon-abierta.webp",
-      "caja-corazon-detalle.webp"
+      "img/caja-corazon-cerrada.webp",
+      "img/caja-corazon-abierta.webp",
+      "img/caja-corazon-detalle.webp"
     ]
   },
   {
@@ -35,6 +35,6 @@
     "nombre": "Llavero Código Spotify",
     "descripcion": "Acrílico negro grabado a láser con tu canción favorita.",
     "precio": 40,
-    "imagen": "llavero-spotify.webp"
+    "imagen": "img/llavero-spotify.webp"
   }
 ]
