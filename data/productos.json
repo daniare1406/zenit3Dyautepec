@@ -2,36 +2,39 @@
   {
     "categoria": "ahorro",
     "nombre": "Caja Reto $1,000 (sin ventana)",
-    "descripcion": "MDF 3mm corte láser. Ideal para iniciar el año ahorrando.",
+    "descripcion": "MDF 3mm corte láser con parte trasera grabada.",
     "precio": 50,
-    "imagen": "img/caja-ahorro-1000.webp"
+    "imagenes": [
+      "caja-1000-frente.webp",
+      "caja-1000-atras.webp"
+    ]
   },
   {
     "categoria": "ahorro",
     "nombre": "Caja Reto $1,000 (con ventana)",
     "descripcion": "MDF 3mm con ventana de acetato grabada a láser.",
     "precio": 70,
-    "imagen": "img/caja-ahorro-1000.webp"
+    "imagenes": [
+      "caja-1000-frente.webp",
+      "caja-1000-ventana.webp"
+    ]
   },
   {
     "categoria": "san-valentin",
     "nombre": "Caja Corazón Doble Puerta",
     "descripcion": "Triplay 10x12 cm con puertas que abren hacia los lados.",
     "precio": 120,
-    "imagen": "img/caja-corazon.webp"
+    "imagenes": [
+      "caja-corazon-cerrada.webp",
+      "caja-corazon-abierta.webp",
+      "caja-corazon-detalle.webp"
+    ]
   },
   {
     "categoria": "llaveros",
     "nombre": "Llavero Código Spotify",
     "descripcion": "Acrílico negro grabado a láser con tu canción favorita.",
     "precio": 40,
-    "imagen": "img/llavero-spotify.webp"
-  },
-  {
-    "categoria": "llaveros",
-    "nombre": "Placa Huesito Mascota",
-    "descripcion": "Grabado láser personalizado en ambos lados. 9 colores disponibles.",
-    "precio": 50,
-    "imagen": "placa-huesito.webp"
+    "imagen": "llavero-spotify.webp"
   }
 ]
